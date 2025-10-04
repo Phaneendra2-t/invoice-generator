@@ -1,0 +1,91 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         INVOICE AUTOMATION - QUICK START GUIDE                ║
+║                    Frontend Demo Version                       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📋 REQUIREMENTS:
+   ✓ Node.js 18+ installed
+   ✓ npm installed
+   ✓ Modern web browser (Chrome, Firefox, Edge)
+
+🚀 OPTION 1: QUICK START (Easiest)
+   
+   1. Double-click: INSTALL.bat
+      (This installs all dependencies)
+   
+   2. Double-click: START.bat
+      (This starts the application)
+   
+   3. Browser will open automatically at:
+      http://localhost:5173
+
+🔧 OPTION 2: MANUAL START
+
+   1. Open Terminal/PowerShell in this folder
+   
+   2. Install dependencies:
+      npm install
+   
+   3. Start development server:
+      npm run dev
+   
+   4. Open browser:
+      http://localhost:5173
+
+🔐 LOGIN CREDENTIALS:
+   
+   Email:    admin@example.com
+   Password: admin123
+
+✨ FEATURES TO TRY:
+
+   1. DASHBOARD
+      - View statistics and charts
+      - See invoice/payment summaries
+   
+   2. INVOICES
+      - Click "Upload Invoice" to simulate upload
+      - View invoice list
+      - Click eye icon to see details
+      - Approve/Reject pending invoices
+   
+   3. PAYMENTS
+      - Track payment transactions
+      - View payment status
+   
+   4. RECONCILIATION
+      - Generate reports
+      - View aging analysis
+      - Export to PDF (simulated)
+
+📝 NOTES:
+
+   ✓ This is a DEMO version - no backend required!
+   ✓ All data is mock/simulated
+   ✓ No real OCR processing
+   ✓ No real payment processing
+   ✓ Perfect for UI demonstrations
+
+🛑 TO STOP:
+   
+   Press Ctrl+C in the terminal
+   Or close the terminal window
+
+🐛 TROUBLESHOOTING:
+
+   Problem: Port 5173 already in use
+   Solution: Close other Vite apps or change port in vite.config.js
+
+   Problem: npm command not found
+   Solution: Install Node.js from nodejs.org
+
+   Problem: Dependencies not installing
+   Solution: Delete node_modules folder and run npm install again
+
+📧 SUPPORT:
+   
+   Check README.md for more details
+   
+═══════════════════════════════════════════════════════════════
+
+🎉 Enjoy the demo! 🎉
